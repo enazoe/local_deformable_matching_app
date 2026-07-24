@@ -1,2 +1,20 @@
-# local_deformable_matching_app
-local deformable matching software
+# 局部形变匹配（Local Deformable Matching）
+
+一款面向工业视觉场景的局部可变形模板匹配软件。
+
+本项目复现了 **HALCON 的局部可变形匹配（Local Deformable Matching）算法**。软件能够从模板图像中提取特征，在场景图像中定位目标，并通过局部形变优化适应包装褶皱、轻微拉伸、旋转和缩放等变化。
+
+## 软件界面
+
+![局部形变匹配软件界面](data/app.png)
+
+## 主要功能
+
+- 可变形模板创建与特征显示
+- 多目标定位及匹配分数输出
+- 旋转、缩放和局部非刚性形变匹配
+- 匹配轮廓可视化
+- 基于 Golden Image 的缺陷检测
+- 匹配耗时与缺陷信息统计
+
+> 本项目是对 HALCON 局部可变形匹配能力的独立复现，并非 HALCON 官方组件，实际参数和匹配结果可能存在差异。
